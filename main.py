@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "The intern asked what we do here, and three managers gave three different answers, all of them in a meeting about alignment."
+LINE = "My boss praised my work-life balance in a 9 PM email that ended with 'no rush, just need it by morning.'"
 
 
 def main() -> None:
